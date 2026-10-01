@@ -32,3 +32,34 @@ function mokshya_blocks_load_textdomain() {
 	load_plugin_textdomain( 'mokshya-blocks', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
 }
 add_action( 'init', 'mokshya_blocks_load_textdomain' );
+
+/**
+ * Register plugin blocks.
+ *
+ * Runs on `init` before the theme's registration (plugins load first), so the
+ * plugin's copy wins for any block that exists in both.
+ */
+function mokshya_blocks_register_blocks() {
+	register_block_type( MOKSHYA_BLOCKS_DIR . 'blocks/hero' );
+}
+add_action( 'init', 'mokshya_blocks_register_blocks' );
+
+/**
+ * Register the "Mokshya Blocks Plugin" inserter category, pinned to the top.
+ *
+ * @param array $categories Registered block categories.
+ * @return array Modified block categories.
+ */
+function mokshya_blocks_register_block_categories( $categories ) {
+	return array_merge(
+		array(
+			array(
+				'slug'  => 'mokshya-blocks-plugin',
+				'title' => __( 'Mokshya Blocks Plugin', 'mokshya-blocks' ),
+				'icon'  => 'block-default',
+			),
+		),
+		$categories
+	);
+}
+add_filter( 'block_categories_all', 'mokshya_blocks_register_block_categories' );
