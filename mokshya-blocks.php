@@ -3,7 +3,7 @@
  * Plugin Name:       Mokshya Blocks
  * Plugin URI:        https://github.com/Sakarrr/mokshya-blocks
  * Description:       Custom Gutenberg blocks for the Mokshya theme. Works as a companion plugin or standalone.
- * Version:           0.1.0
+ * Version:           0.2.0
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Sakar
@@ -20,10 +20,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MOKSHYA_BLOCKS_VERSION', '0.1.0' );
+define( 'MOKSHYA_BLOCKS_VERSION', '0.2.0' );
 define( 'MOKSHYA_BLOCKS_FILE', __FILE__ );
 define( 'MOKSHYA_BLOCKS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MOKSHYA_BLOCKS_URI', plugin_dir_url( __FILE__ ) );
+
+require_once MOKSHYA_BLOCKS_DIR . 'inc/helpers.php';
 
 /**
  * Load plugin translations.
@@ -40,7 +42,20 @@ add_action( 'init', 'mokshya_blocks_load_textdomain' );
  * plugin's copy wins for any block that exists in both.
  */
 function mokshya_blocks_register_blocks() {
-	register_block_type( MOKSHYA_BLOCKS_DIR . 'blocks/hero' );
+	$blocks = array(
+		'featured-post',
+		'hero',
+		'slider',
+		'slider-slide',
+		'stats-counter',
+		'team-members',
+		'team-member',
+		'testimonial',
+	);
+
+	foreach ( $blocks as $block ) {
+		register_block_type( MOKSHYA_BLOCKS_DIR . 'blocks/' . $block );
+	}
 }
 add_action( 'init', 'mokshya_blocks_register_blocks' );
 
