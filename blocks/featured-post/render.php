@@ -102,7 +102,7 @@ $render_featured_post_card = function ( $card_post, $is_featured = false ) use (
 		if ( $has_image ) {
 			$image_html = get_the_post_thumbnail(
 				$card_post,
-				'mokshya-thumbnail',
+				'medium_large',
 				array(
 					'class' => 'featured-post-block__image',
 					'alt'   => esc_attr( wp_strip_all_tags( $title ) ),

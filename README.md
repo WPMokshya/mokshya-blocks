@@ -1,6 +1,6 @@
 # Mokshya Blocks
 
-Custom Gutenberg blocks for the Mokshya WordPress theme. Works as a companion plugin or standalone.
+Hero, featured posts, slider, stats, team and testimonial blocks for the WordPress block editor. Works with any theme.
 
 - **Version:** 0.2.0
 - **Requires:** WordPress 6.3+, PHP 7.4+

@@ -8,11 +8,13 @@ Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Custom Gutenberg blocks for the Mokshya theme. Works as a companion plugin or standalone.
+Hero, featured posts, slider, stats, team and testimonial blocks for the block editor. Works with any theme.
 
 == Description ==
 
-Mokshya Blocks provides the custom blocks used by the Mokshya theme, so your content keeps working regardless of the active theme.
+Mokshya Blocks adds a set of ready-made content blocks to the block editor: hero sections, post grids, sliders, statistics, team sections and testimonials.
+
+Each block ships with its own styles and scripts, so it works with any theme, block or classic, and needs no build step or extra setup.
 
 All blocks appear in the block inserter under the **Mokshya Blocks Plugin** category.
 
@@ -37,22 +39,23 @@ No build step is required.
 
 == Frequently Asked Questions ==
 
-= Do I need the Mokshya theme? =
+= Does it work with my theme? =
 
-No. The blocks are self-contained and work with any theme. They are styled to match Mokshya, so other themes may need small style adjustments.
+Yes. The blocks don't depend on any particular theme. They include their own spacing and colors, so they look consistent across themes. You may want small CSS tweaks to match your theme's design exactly.
 
-= Will my existing content break when I activate the plugin? =
+= Where do I find the blocks? =
 
-No. The plugin keeps the original block names and attributes, so existing blocks render with the plugin's version.
+In the block editor, open the inserter and look for the **Mokshya Blocks Plugin** category, or search for "Mokshya".
 
 == Changelog ==
 
 = 0.2.0 =
-* Added: Featured Post, Slider, Slider Slide, Stats / Counter, Team Members, Team Member and Testimonial blocks, moved from the Mokshya theme.
+* Added: Featured Post, Slider, Slider Slide, Stats / Counter, Team Members, Team Member and Testimonial blocks.
 * Added: "Mokshya" prefix to all block titles.
-* Added: Bundled placeholder image and helper functions so the blocks no longer depend on the theme.
+* Added: Bundled placeholder image for posts and slides without media.
 * Changed: Asset versions now use file modification times, so browser caches refresh after edits.
+* Changed: Featured Post images use the core `medium_large` size, so they no longer rely on a theme-registered image size.
 
 = 0.1.0 =
 * Initial plugin setup.
-* Added: Hero block, moved from the Mokshya theme.
+* Added: Hero block.

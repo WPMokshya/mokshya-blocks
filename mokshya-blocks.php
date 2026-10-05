@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Mokshya Blocks
  * Plugin URI:        https://github.com/Sakarrr/mokshya-blocks
- * Description:       Custom Gutenberg blocks for the Mokshya theme. Works as a companion plugin or standalone.
+ * Description:       Hero, featured posts, slider, stats, team and testimonial blocks for the block editor. Works with any theme.
  * Version:           0.2.0
  * Requires at least: 6.3
  * Requires PHP:      7.4
@@ -38,8 +38,8 @@ add_action( 'init', 'mokshya_blocks_load_textdomain' );
 /**
  * Register plugin blocks.
  *
- * Runs on `init` before the theme's registration (plugins load first), so the
- * plugin's copy wins for any block that exists in both.
+ * Plugins load before themes, so if a theme registers a block with the same
+ * name, the plugin's copy wins.
  */
 function mokshya_blocks_register_blocks() {
 	$blocks = array(
