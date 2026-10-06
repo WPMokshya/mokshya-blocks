@@ -57,6 +57,17 @@
 	}
 
 	blocks.registerBlockType( 'mokshya/stats-counter', {
+		icon: {
+			foreground: '#c4622d',
+			src: el(
+				'svg',
+				{ xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24', width: 24, height: 24, 'aria-hidden': true, focusable: false },
+				el( 'rect', { x: '4', y: '13', width: '4', height: '5.5', rx: '1', fill: 'currentColor' } ),
+				el( 'rect', { x: '10', y: '9', width: '4', height: '9.5', rx: '1', fill: 'currentColor' } ),
+				el( 'rect', { x: '16', y: '4.5', width: '4', height: '14', rx: '1', fill: 'currentColor' } ),
+				el( 'path', { d: 'M2.75 20.75h18.5', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } )
+			),
+		},
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;

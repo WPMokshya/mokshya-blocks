@@ -121,6 +121,11 @@
 	border: 2px solid currentColor;
 }
 
+.hero-block--dark .hero-block__button--secondary,
+.hero-block--has-image .hero-block__button--secondary {
+	color: #fff;
+}
+
 .hero-block__button:hover {
 	opacity: 0.85;
 }

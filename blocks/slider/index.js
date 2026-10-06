@@ -21,6 +21,21 @@
 	var TEMPLATE = [ [ 'mokshya/slider-slide' ], [ 'mokshya/slider-slide' ] ];
 
 	blocks.registerBlockType( 'mokshya/slider', {
+		icon: {
+			foreground: '#c4622d',
+			src: el(
+				'svg',
+				{ xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24', width: 24, height: 24, 'aria-hidden': true, focusable: false },
+				el( 'rect', { x: '5.75', y: '3.75', width: '12.5', height: '12.5', rx: '1.5', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'path', { d: 'M8.5 13.5l2.5-3 2 2 1.5-1.5 1.5 2.5', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'circle', { cx: '14.75', cy: '7.25', r: '1.25', fill: 'currentColor' } ),
+				el( 'path', { d: 'M3.25 7.5L1.75 10l1.5 2.5', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'path', { d: 'M20.75 7.5l1.5 2.5-1.5 2.5', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'circle', { cx: '8.5', cy: '20', r: '1', fill: 'currentColor', opacity: '0.45' } ),
+				el( 'circle', { cx: '12', cy: '20', r: '1.25', fill: 'currentColor' } ),
+				el( 'circle', { cx: '15.5', cy: '20', r: '1', fill: 'currentColor', opacity: '0.45' } )
+			),
+		},
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;

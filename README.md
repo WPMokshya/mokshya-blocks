@@ -35,8 +35,10 @@ mokshya-blocks/
 ├── mokshya-blocks.php      # Plugin header, constants, block + category registration
 ├── inc/helpers.php         # Render helpers (category colors, read time)
 ├── assets/images/          # Shared placeholder image
+├── .wordpress-org/         # WordPress.org icon, banners and screenshots (not shipped)
 └── blocks/<block>/
     ├── block.json          # Block metadata (assets loaded via file:./…)
+    ├── icon.svg            # Block icon (mirrored in index.js)
     ├── index.js            # Editor script
     ├── index.asset.php     # Editor script dependencies + version
     ├── render.php          # Server-side render
@@ -49,6 +51,11 @@ mokshya-blocks/
 1. Create `blocks/<block>/` with a `block.json` that uses `"category": "mokshya-blocks-plugin"` and a title starting with **Mokshya**.
 2. Add an `index.asset.php` that lists the `wp-*` script dependencies.
 3. Add the folder name to `$blocks` in `mokshya_blocks_register_blocks()`.
+4. Add a 24×24 `icon.svg` (using `currentColor`) and the matching `icon` setting in `index.js`.
+
+## WordPress.org assets
+
+The plugin icon, banners and screenshots live in `.wordpress-org/`. They are excluded from the plugin zip by `.distignore` and go to the SVN `assets/` directory instead. Screenshot captions are in the `== Screenshots ==` section of `readme.txt`, in the same order as `screenshot-1.png` … `screenshot-7.png`.
 
 ## Changelog
 

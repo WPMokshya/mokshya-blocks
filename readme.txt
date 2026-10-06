@@ -47,6 +47,16 @@ Yes. The blocks don't depend on any particular theme. They include their own spa
 
 In the block editor, open the inserter and look for the **Mokshya Blocks Plugin** category, or search for "Mokshya".
 
+== Screenshots ==
+
+1. All Mokshya blocks in the block inserter.
+2. Mokshya Hero with a background image, overlay and two call-to-action buttons.
+3. Mokshya Featured Post showing a grid of post cards with category, author, date and read time.
+4. Mokshya Slider in the full-width style with captions, arrows and pagination.
+5. Mokshya Stats / Counter in the boxed layout.
+6. Mokshya Team Members in a grid of Team Member cards with photos, bios and social links.
+7. Mokshya Testimonial slider with quotes, avatars and ratings.
+
 == Changelog ==
 
 = 0.2.0 =

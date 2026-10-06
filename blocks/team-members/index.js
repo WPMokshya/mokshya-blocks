@@ -31,6 +31,19 @@
 	];
 
 	blocks.registerBlockType( 'mokshya/team-members', {
+		icon: {
+			foreground: '#c4622d',
+			src: el(
+				'svg',
+				{ xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24', width: 24, height: 24, 'aria-hidden': true, focusable: false },
+				el( 'circle', { cx: '12', cy: '8', r: '2.75', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'path', { d: 'M6.75 19.25v-.75a5.25 5.25 0 0110.5 0v.75', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'circle', { cx: '5.25', cy: '9.75', r: '2', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'path', { d: 'M1.75 18v-.25a3.5 3.5 0 014.6-3.3', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'circle', { cx: '18.75', cy: '9.75', r: '2', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'path', { d: 'M22.25 18v-.25a3.5 3.5 0 00-4.6-3.3', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } )
+			),
+		},
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;
