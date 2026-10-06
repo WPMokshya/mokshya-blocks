@@ -66,6 +66,13 @@ In the block editor, open the inserter and look for the **Mokshya Blocks Plugin*
 * Changed: Asset versions now use file modification times, so browser caches refresh after edits.
 * Changed: Featured Post images use the core `medium_large` size, so they no longer rely on a theme-registered image size.
 
+
+== Upgrade Notice ==
+
+= 0.2.0 =
+Adds seven new blocks: Featured Post, Slider, Stats / Counter, Team Members and Testimonial, plus their child blocks. Existing Hero blocks keep working unchanged.
+
 = 0.1.0 =
 * Initial plugin setup.
 * Added: Hero block.
+
