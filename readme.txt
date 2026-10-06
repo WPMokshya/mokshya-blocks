@@ -29,6 +29,10 @@ All blocks appear in the block inserter under the **Mokshya Blocks Plugin** cate
 * **Mokshya Team Member** - A single member's photo, name, role, bio and social links, used inside the Team Members block.
 * **Mokshya Testimonial** - Responsive slider of customer testimonials with quotes, author details, avatars and ratings.
 
+= Source code and bug reports =
+
+Development happens on GitHub: [github.com/Sakarrr/mokshya-blocks](https://github.com/Sakarrr/mokshya-blocks). Report bugs or request features in the [issue tracker](https://github.com/Sakarrr/mokshya-blocks/issues). Pull requests are welcome.
+
 == Installation ==
 
 1. Upload the `mokshya-blocks` folder to `/wp-content/plugins/`, or install the plugin from the Plugins screen.
