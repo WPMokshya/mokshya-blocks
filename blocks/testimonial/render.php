@@ -45,7 +45,7 @@ $wrapper_attributes = get_block_wrapper_attributes(
 	<?php if ( $title || $description ) : ?>
 		<header class="testimonial-block__header">
 			<?php if ( $title ) : ?><h2 class="testimonial-block__title"><?php echo esc_html( $title ); ?></h2><?php endif; ?>
-			<?php if ( $description ) : ?><div class="testimonial-block__description"><?php echo nl2br( wp_kses_post( $description ) ); ?></div><?php endif; ?>
+			<?php if ( $description ) : ?><div class="testimonial-block__description"><?php echo wp_kses_post( nl2br( $description ) ); ?></div><?php endif; ?>
 		</header>
 	<?php endif; ?>
 	<div class="testimonial-block__viewport">
@@ -59,7 +59,7 @@ $wrapper_attributes = get_block_wrapper_attributes(
 			?>
 			<figure class="testimonial-block__slide" data-slide-index="<?php echo esc_attr( $index ); ?>">
 				<span class="testimonial-block__mark" aria-hidden="true">&ldquo;</span>
-				<blockquote class="testimonial-block__quote"><?php echo wpautop( wp_kses_post( $quote ) ); ?></blockquote>
+				<blockquote class="testimonial-block__quote"><?php echo wp_kses_post( wpautop( $quote ) ); ?></blockquote>
 				<?php if ( $rating ) : ?>
 					<div class="testimonial-block__rating" aria-label="<?php echo esc_attr( sprintf( __( '%d out of 5 stars', 'mokshya-blocks' ), $rating ) ); ?>"><?php echo wp_kses_post( str_repeat( '&#9733;', $rating ) ); ?></div>
 				<?php endif; ?>
