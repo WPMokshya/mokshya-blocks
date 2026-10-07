@@ -100,7 +100,7 @@
 					testimonials.map( function ( testimonial, index ) {
 						return el(
 							PanelBody,
-							{ title: sprintf( __( 'Testimonial %d', 'mokshya-blocks' ), index + 1 ), initialOpen: index === 0, key: index },
+							{ title: sprintf( /* translators: %d: testimonial number. */ __( 'Testimonial %d', 'mokshya-blocks' ), index + 1 ), initialOpen: index === 0, key: index },
 							el( TextareaControl, {
 								label: __( 'Quote', 'mokshya-blocks' ),
 								value: testimonial.quote,

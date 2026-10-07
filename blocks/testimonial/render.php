@@ -61,7 +61,7 @@ $wrapper_attributes = get_block_wrapper_attributes(
 				<span class="testimonial-block__mark" aria-hidden="true">&ldquo;</span>
 				<blockquote class="testimonial-block__quote"><?php echo wp_kses_post( wpautop( $quote ) ); ?></blockquote>
 				<?php if ( $rating ) : ?>
-					<div class="testimonial-block__rating" aria-label="<?php echo esc_attr( sprintf( __( '%d out of 5 stars', 'mokshya-blocks' ), $rating ) ); ?>"><?php echo wp_kses_post( str_repeat( '&#9733;', $rating ) ); ?></div>
+					<div class="testimonial-block__rating" aria-label="<?php echo esc_attr( sprintf( /* translators: %d: star rating, 0-5. */ __( '%d out of 5 stars', 'mokshya-blocks' ), $rating ) ); ?>"><?php echo wp_kses_post( str_repeat( '&#9733;', $rating ) ); ?></div>
 				<?php endif; ?>
 				<figcaption class="testimonial-block__author">
 					<?php if ( $image_url ) : ?><img class="testimonial-block__avatar" src="<?php echo esc_url( $image_url ); ?>" alt="<?php echo esc_attr( $author ); ?>" /><?php endif; ?>
@@ -78,7 +78,7 @@ $wrapper_attributes = get_block_wrapper_attributes(
 		<div class="testimonial-block__controls" aria-label="<?php esc_attr_e( 'Testimonial slider controls', 'mokshya-blocks' ); ?>">
 			<button type="button" class="testimonial-block__button testimonial-block__button--previous" aria-label="<?php esc_attr_e( 'Previous testimonial', 'mokshya-blocks' ); ?>">&#8592;</button>
 			<div class="testimonial-block__dots">
-				<?php foreach ( $testimonials as $index => $testimonial ) : ?><button type="button" class="testimonial-block__dot<?php echo 0 === $index ? ' is-active' : ''; ?>" data-slide-to="<?php echo esc_attr( $index ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Show testimonial %d', 'mokshya-blocks' ), $index + 1 ) ); ?>"></button><?php endforeach; ?>
+				<?php foreach ( $testimonials as $index => $testimonial ) : ?><button type="button" class="testimonial-block__dot<?php echo 0 === $index ? ' is-active' : ''; ?>" data-slide-to="<?php echo esc_attr( $index ); ?>" aria-label="<?php echo esc_attr( sprintf( /* translators: %d: testimonial number. */ __( 'Show testimonial %d', 'mokshya-blocks' ), $index + 1 ) ); ?>"></button><?php endforeach; ?>
 			</div>
 			<button type="button" class="testimonial-block__button testimonial-block__button--next" aria-label="<?php esc_attr_e( 'Next testimonial', 'mokshya-blocks' ); ?>">&#8594;</button>
 		</div>

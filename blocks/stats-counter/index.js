@@ -137,7 +137,7 @@
 					stats.map( function ( stat, index ) {
 						return el(
 							PanelBody,
-							{ title: sprintf( __( 'Statistic %d', 'mokshya-blocks' ), index + 1 ), initialOpen: 0 === index, key: index },
+							{ title: sprintf( /* translators: %d: statistic number. */ __( 'Statistic %d', 'mokshya-blocks' ), index + 1 ), initialOpen: 0 === index, key: index },
 							el( TextControl, { label: __( 'Value', 'mokshya-blocks' ), value: stat.value, onChange: function ( value ) { updateStat( index, { value: value } ); } } ),
 							el( TextControl, { label: __( 'Suffix', 'mokshya-blocks' ), value: stat.suffix, onChange: function ( value ) { updateStat( index, { suffix: value } ); } } ),
 							el( TextControl, { label: __( 'Label', 'mokshya-blocks' ), value: stat.label, onChange: function ( value ) { updateStat( index, { label: value } ); } } ),
