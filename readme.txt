@@ -61,6 +61,17 @@ In the block editor, open the inserter and look for the **Mokshya Blocks Plugin*
 6. Mokshya Team Members in a grid of Team Member cards with photos, bios and social links.
 7. Mokshya Testimonial slider with quotes, avatars and ratings.
 
+== Copyright ==
+
+Mokshya Blocks is distributed under the terms of the GNU GPL v2 or later.
+
+All images and icons bundled with the plugin are original work created for Mokshya Blocks and are released under the same license (GPLv2 or later):
+
+* assets/images/image.png - placeholder image for posts and slides without media.
+* blocks/*/icon.svg - block inserter icons.
+
+The plugin bundles no third-party images, fonts or libraries.
+
 == Changelog ==
 
 = 0.2.0 =
