@@ -11,7 +11,6 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       mokshya-blocks
- * Domain Path:       /languages
  *
  * @package MokshyaBlocks
  */
@@ -26,14 +25,6 @@ define( 'MOKSHYA_BLOCKS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MOKSHYA_BLOCKS_URI', plugin_dir_url( __FILE__ ) );
 
 require_once MOKSHYA_BLOCKS_DIR . 'inc/helpers.php';
-
-/**
- * Load plugin translations.
- */
-function mokshya_blocks_load_textdomain() {
-	load_plugin_textdomain( 'mokshya-blocks', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
-}
-add_action( 'init', 'mokshya_blocks_load_textdomain' );
 
 /**
  * Register plugin blocks.
