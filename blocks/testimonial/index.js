@@ -29,6 +29,16 @@
 	}
 
 	blocks.registerBlockType( 'mokshya/testimonial', {
+		icon: {
+			foreground: '#c4622d',
+			src: el(
+				'svg',
+				{ xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24', width: 24, height: 24, 'aria-hidden': true, focusable: false },
+				el( 'path', { d: 'M4.75 3.75h14.5a2 2 0 012 2v9a2 2 0 01-2 2H11l-4.25 3.5v-3.5h-2a2 2 0 01-2-2v-9a2 2 0 012-2z', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'path', { d: 'M7.5 7.5h3.25v2.75c0 1.65-.95 2.7-2.5 3.1l-.4-.95c.85-.35 1.25-.95 1.3-1.65H7.5z', fill: 'currentColor' } ),
+				el( 'path', { d: 'M13.25 7.5h3.25v2.75c0 1.65-.95 2.7-2.5 3.1l-.4-.95c.85-.35 1.25-.95 1.3-1.65h-1.65z', fill: 'currentColor' } )
+			),
+		},
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;
@@ -90,7 +100,7 @@
 					testimonials.map( function ( testimonial, index ) {
 						return el(
 							PanelBody,
-							{ title: sprintf( __( 'Testimonial %d', 'mokshya-blocks' ), index + 1 ), initialOpen: index === 0, key: index },
+							{ title: sprintf( /* translators: %d: testimonial number. */ __( 'Testimonial %d', 'mokshya-blocks' ), index + 1 ), initialOpen: index === 0, key: index },
 							el( TextareaControl, {
 								label: __( 'Quote', 'mokshya-blocks' ),
 								value: testimonial.quote,

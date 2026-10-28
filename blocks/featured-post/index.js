@@ -17,6 +17,21 @@
 	var ServerSideRender = serverSideRender;
 
 	blocks.registerBlockType( 'mokshya/featured-post', {
+		icon: {
+			foreground: '#c4622d',
+			src: el(
+				'svg',
+				{ xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24', width: 24, height: 24, 'aria-hidden': true, focusable: false },
+				el( 'rect', { x: '2.75', y: '3.75', width: '8', height: '16.5', rx: '1.5', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'rect', { x: '4.5', y: '5.5', width: '4.5', height: '4.5', rx: '0.75', fill: 'currentColor' } ),
+				el( 'rect', { x: '4.5', y: '12', width: '4.5', height: '1.25', rx: '0.625', fill: 'currentColor' } ),
+				el( 'rect', { x: '4.5', y: '14.75', width: '3', height: '1.25', rx: '0.625', fill: 'currentColor' } ),
+				el( 'rect', { x: '13.25', y: '3.75', width: '8', height: '16.5', rx: '1.5', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'rect', { x: '15', y: '5.5', width: '4.5', height: '4.5', rx: '0.75', fill: 'currentColor' } ),
+				el( 'rect', { x: '15', y: '12', width: '4.5', height: '1.25', rx: '0.625', fill: 'currentColor' } ),
+				el( 'rect', { x: '15', y: '14.75', width: '3', height: '1.25', rx: '0.625', fill: 'currentColor' } )
+			),
+		},
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;

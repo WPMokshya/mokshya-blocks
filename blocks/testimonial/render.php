@@ -45,7 +45,7 @@ $wrapper_attributes = get_block_wrapper_attributes(
 	<?php if ( $title || $description ) : ?>
 		<header class="testimonial-block__header">
 			<?php if ( $title ) : ?><h2 class="testimonial-block__title"><?php echo esc_html( $title ); ?></h2><?php endif; ?>
-			<?php if ( $description ) : ?><div class="testimonial-block__description"><?php echo nl2br( wp_kses_post( $description ) ); ?></div><?php endif; ?>
+			<?php if ( $description ) : ?><div class="testimonial-block__description"><?php echo wp_kses_post( nl2br( $description ) ); ?></div><?php endif; ?>
 		</header>
 	<?php endif; ?>
 	<div class="testimonial-block__viewport">
@@ -59,9 +59,9 @@ $wrapper_attributes = get_block_wrapper_attributes(
 			?>
 			<figure class="testimonial-block__slide" data-slide-index="<?php echo esc_attr( $index ); ?>">
 				<span class="testimonial-block__mark" aria-hidden="true">&ldquo;</span>
-				<blockquote class="testimonial-block__quote"><?php echo wpautop( wp_kses_post( $quote ) ); ?></blockquote>
+				<blockquote class="testimonial-block__quote"><?php echo wp_kses_post( wpautop( $quote ) ); ?></blockquote>
 				<?php if ( $rating ) : ?>
-					<div class="testimonial-block__rating" aria-label="<?php echo esc_attr( sprintf( __( '%d out of 5 stars', 'mokshya-blocks' ), $rating ) ); ?>"><?php echo wp_kses_post( str_repeat( '&#9733;', $rating ) ); ?></div>
+					<div class="testimonial-block__rating" aria-label="<?php echo esc_attr( sprintf( /* translators: %d: star rating, 0-5. */ __( '%d out of 5 stars', 'mokshya-blocks' ), $rating ) ); ?>"><?php echo wp_kses_post( str_repeat( '&#9733;', $rating ) ); ?></div>
 				<?php endif; ?>
 				<figcaption class="testimonial-block__author">
 					<?php if ( $image_url ) : ?><img class="testimonial-block__avatar" src="<?php echo esc_url( $image_url ); ?>" alt="<?php echo esc_attr( $author ); ?>" /><?php endif; ?>
@@ -78,7 +78,7 @@ $wrapper_attributes = get_block_wrapper_attributes(
 		<div class="testimonial-block__controls" aria-label="<?php esc_attr_e( 'Testimonial slider controls', 'mokshya-blocks' ); ?>">
 			<button type="button" class="testimonial-block__button testimonial-block__button--previous" aria-label="<?php esc_attr_e( 'Previous testimonial', 'mokshya-blocks' ); ?>">&#8592;</button>
 			<div class="testimonial-block__dots">
-				<?php foreach ( $testimonials as $index => $testimonial ) : ?><button type="button" class="testimonial-block__dot<?php echo 0 === $index ? ' is-active' : ''; ?>" data-slide-to="<?php echo esc_attr( $index ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Show testimonial %d', 'mokshya-blocks' ), $index + 1 ) ); ?>"></button><?php endforeach; ?>
+				<?php foreach ( $testimonials as $index => $testimonial ) : ?><button type="button" class="testimonial-block__dot<?php echo 0 === $index ? ' is-active' : ''; ?>" data-slide-to="<?php echo esc_attr( $index ); ?>" aria-label="<?php echo esc_attr( sprintf( /* translators: %d: testimonial number. */ __( 'Show testimonial %d', 'mokshya-blocks' ), $index + 1 ) ); ?>"></button><?php endforeach; ?>
 			</div>
 			<button type="button" class="testimonial-block__button testimonial-block__button--next" aria-label="<?php esc_attr_e( 'Next testimonial', 'mokshya-blocks' ); ?>">&#8594;</button>
 		</div>

@@ -104,12 +104,16 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => 'team-memb
 					}
 
 					if ( 'email' === $platform ) {
-						// antispambot() HTML-entity-encodes every character, so the
-						// result must be echoed as-is rather than passed through
-						// esc_attr() again (which would corrupt the entities).
-						$href = 'mailto:' . antispambot( preg_replace( '/^mailto:/i', '', $url ) );
+						$email = sanitize_email( preg_replace( '/^mailto:/i', '', $url ) );
+
+						if ( ! is_email( $email ) ) {
+							continue;
+						}
+
+						// antispambot() emits numeric entities, which esc_url() preserves.
+						$href = 'mailto:' . antispambot( $email );
 					} else {
-						$href = esc_url( $url );
+						$href = $url;
 					}
 
 					/* translators: 1: team member name, 2: social platform name, e.g. "Jane Doe on LinkedIn". */
@@ -117,7 +121,7 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => 'team-memb
 					?>
 					<a
 						class="team-member-card__social-link team-member-card__social-link--<?php echo esc_attr( $platform ); ?>"
-						href="<?php echo $href; // phpcs:ignore WordPress.Security.EscapeOutput ?>"
+						href="<?php echo esc_url( $href ); ?>"
 						aria-label="<?php echo esc_attr( $aria_label ); ?>"
 						<?php echo 'email' === $platform ? '' : 'target="_blank" rel="noopener noreferrer"'; // phpcs:ignore WordPress.Security.EscapeOutput ?>
 					><?php echo $mokshya_team_member_social_icon( $platform ); // phpcs:ignore WordPress.Security.EscapeOutput ?></a>

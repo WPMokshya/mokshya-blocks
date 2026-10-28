@@ -70,6 +70,16 @@
 	}
 
 	blocks.registerBlockType( 'mokshya/team-member', {
+		icon: {
+			foreground: '#c4622d',
+			src: el(
+				'svg',
+				{ xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24', width: 24, height: 24, 'aria-hidden': true, focusable: false },
+				el( 'rect', { x: '3.75', y: '2.75', width: '16.5', height: '18.5', rx: '2', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'circle', { cx: '12', cy: '9', r: '2.75', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'path', { d: 'M7.75 17.25a4.25 4.25 0 018.5 0', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } )
+			),
+		},
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;

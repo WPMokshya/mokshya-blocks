@@ -8,11 +8,13 @@ Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Custom Gutenberg blocks for the Mokshya theme. Works as a companion plugin or standalone.
+Hero, featured posts, slider, stats, team and testimonial blocks for the block editor. Works with any theme.
 
 == Description ==
 
-Mokshya Blocks provides the custom blocks used by the Mokshya theme, so your content keeps working regardless of the active theme.
+Mokshya Blocks adds a set of ready-made content blocks to the block editor: hero sections, post grids, sliders, statistics, team sections and testimonials.
+
+Each block ships with its own styles and scripts, so it works with any theme, block or classic, and needs no build step or extra setup.
 
 All blocks appear in the block inserter under the **Mokshya Blocks Plugin** category.
 
@@ -27,6 +29,10 @@ All blocks appear in the block inserter under the **Mokshya Blocks Plugin** cate
 * **Mokshya Team Member** - A single member's photo, name, role, bio and social links, used inside the Team Members block.
 * **Mokshya Testimonial** - Responsive slider of customer testimonials with quotes, author details, avatars and ratings.
 
+= Source code and bug reports =
+
+Development happens on GitHub: [github.com/Sakarrr/mokshya-blocks](https://github.com/Sakarrr/mokshya-blocks). Report bugs or request features in the [issue tracker](https://github.com/Sakarrr/mokshya-blocks/issues). Pull requests are welcome.
+
 == Installation ==
 
 1. Upload the `mokshya-blocks` folder to `/wp-content/plugins/`, or install the plugin from the Plugins screen.
@@ -37,22 +43,51 @@ No build step is required.
 
 == Frequently Asked Questions ==
 
-= Do I need the Mokshya theme? =
+= Does it work with my theme? =
 
-No. The blocks are self-contained and work with any theme. They are styled to match Mokshya, so other themes may need small style adjustments.
+Yes. The blocks don't depend on any particular theme. They include their own spacing and colors, so they look consistent across themes. You may want small CSS tweaks to match your theme's design exactly.
 
-= Will my existing content break when I activate the plugin? =
+= Where do I find the blocks? =
 
-No. The plugin keeps the original block names and attributes, so existing blocks render with the plugin's version.
+In the block editor, open the inserter and look for the **Mokshya Blocks Plugin** category, or search for "Mokshya".
+
+== Screenshots ==
+
+1. All Mokshya blocks in the block inserter.
+2. Mokshya Hero with a background image, overlay and two call-to-action buttons.
+3. Mokshya Featured Post showing a grid of post cards with category, author, date and read time.
+4. Mokshya Slider in the full-width style with captions, arrows and pagination.
+5. Mokshya Stats / Counter in the boxed layout.
+6. Mokshya Team Members in a grid of Team Member cards with photos, bios and social links.
+7. Mokshya Testimonial slider with quotes, avatars and ratings.
+
+== Copyright ==
+
+Mokshya Blocks is distributed under the terms of the GNU GPL v2 or later.
+
+All images and icons bundled with the plugin are original work created for Mokshya Blocks and are released under the same license (GPLv2 or later):
+
+* assets/images/image.png - placeholder image for posts and slides without media.
+* blocks/*/icon.svg - block inserter icons.
+
+The plugin bundles no third-party images, fonts or libraries.
 
 == Changelog ==
 
 = 0.2.0 =
-* Added: Featured Post, Slider, Slider Slide, Stats / Counter, Team Members, Team Member and Testimonial blocks, moved from the Mokshya theme.
+* Added: Featured Post, Slider, Slider Slide, Stats / Counter, Team Members, Team Member and Testimonial blocks.
 * Added: "Mokshya" prefix to all block titles.
-* Added: Bundled placeholder image and helper functions so the blocks no longer depend on the theme.
+* Added: Bundled placeholder image for posts and slides without media.
 * Changed: Asset versions now use file modification times, so browser caches refresh after edits.
+* Changed: Featured Post images use the core `medium_large` size, so they no longer rely on a theme-registered image size.
+
+
+== Upgrade Notice ==
+
+= 0.2.0 =
+Adds seven new blocks: Featured Post, Slider, Stats / Counter, Team Members and Testimonial, plus their child blocks. Existing Hero blocks keep working unchanged.
 
 = 0.1.0 =
 * Initial plugin setup.
-* Added: Hero block, moved from the Mokshya theme.
+* Added: Hero block.
+

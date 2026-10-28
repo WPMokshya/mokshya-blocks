@@ -19,6 +19,17 @@
 	var ServerSideRender = serverSideRender;
 
 	blocks.registerBlockType( 'mokshya/hero', {
+		icon: {
+			foreground: '#c4622d',
+			src: el(
+				'svg',
+				{ xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24', width: 24, height: 24, 'aria-hidden': true, focusable: false },
+				el( 'rect', { x: '2.75', y: '4.75', width: '18.5', height: '14.5', rx: '2', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' } ),
+				el( 'rect', { x: '7', y: '8', width: '10', height: '2', rx: '1', fill: 'currentColor' } ),
+				el( 'rect', { x: '8.5', y: '11.5', width: '7', height: '1.25', rx: '0.625', fill: 'currentColor' } ),
+				el( 'rect', { x: '9.5', y: '14.25', width: '5', height: '2.25', rx: '1.125', fill: 'currentColor' } )
+			),
+		},
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;
