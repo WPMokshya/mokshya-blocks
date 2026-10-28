@@ -1,6 +1,14 @@
-/.git
-/.github
-/.wordpress-org
+.git/
+.github/
+.wordpress-org/
 .distignore
 .gitignore
 README.md
+node_modules/
+vendor/
+tests/
+phpunit.xml
+package.json
+package-lock.json
+yarn.lock
+pnpm-lock.yaml

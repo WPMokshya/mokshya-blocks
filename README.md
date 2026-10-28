@@ -28,6 +28,20 @@ All blocks appear in the inserter under **Mokshya Blocks Plugin**.
 
 There is no build step. The blocks are plain JavaScript that uses the `wp.*` globals.
 
+### Building a release zip
+
+Install [WP-CLI](https://wp-cli.org/) and run this command from the repository root:
+
+```bash
+wp dist-archive . mokshya-blocks.zip
+```
+
+The command creates `mokshya-blocks.zip` using `.distignore`, so development files are left out of the release archive. Before uploading it, inspect the archive with:
+
+```bash
+unzip -l mokshya-blocks.zip
+```
+
 ## Structure
 
 ```
