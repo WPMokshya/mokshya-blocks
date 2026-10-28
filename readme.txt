@@ -67,7 +67,7 @@ Mokshya Blocks is distributed under the terms of the GNU GPL v2 or later.
 
 All images and icons bundled with the plugin are original work created for Mokshya Blocks and are released under the same license (GPLv2 or later):
 
-* assets/images/image.png - placeholder image for posts and slides without media.
+* assets/images/image.png - original placeholder artwork created for Mokshya Blocks, with no external source, used for posts and slides without media.
 * blocks/*/icon.svg - block inserter icons.
 
 The plugin bundles no third-party images, fonts or libraries.
