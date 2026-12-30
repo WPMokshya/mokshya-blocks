@@ -1,8 +1,8 @@
 === Mokshya Blocks ===
-Contributors: Mokshya
+Contributors: WPMokshya
 Tags: blocks, gutenberg, block editor, slider, testimonials
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 0.2.0
 License: GPLv2 or later
@@ -31,7 +31,7 @@ All blocks appear in the block inserter under the **Mokshya Blocks Plugin** cate
 
 = Source code and bug reports =
 
-Development happens on GitHub: [github.com/Sakarrr/mokshya-blocks](https://github.com/Sakarrr/mokshya-blocks). Report bugs or request features in the [issue tracker](https://github.com/Sakarrr/mokshya-blocks/issues). Pull requests are welcome.
+Development happens on GitHub: [github.com/WPMokshya/mokshya-blocks](https://github.com/WPMokshya/mokshya-blocks). Report bugs or request features in the [issue tracker](https://github.com/WPMokshya/mokshya-blocks/issues). Pull requests are welcome.
 
 == Installation ==
 
@@ -81,13 +81,12 @@ The plugin bundles no third-party images, fonts or libraries.
 * Changed: Asset versions now use file modification times, so browser caches refresh after edits.
 * Changed: Featured Post images use the core `medium_large` size, so they no longer rely on a theme-registered image size.
 
+= 0.1.0 =
+* Initial plugin setup.
+* Added: Hero block.
 
 == Upgrade Notice ==
 
 = 0.2.0 =
 Adds seven new blocks: Featured Post, Slider, Stats / Counter, Team Members and Testimonial, plus their child blocks. Existing Hero blocks keep working unchanged.
-
-= 0.1.0 =
-* Initial plugin setup.
-* Added: Hero block.
 

@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       Mokshya Blocks
- * Plugin URI:        https://github.com/Sakarrr/mokshya-blocks
+ * Plugin URI:        https://github.com/WPMokshya/mokshya-blocks
  * Description:       Hero, featured posts, slider, stats, team and testimonial blocks for the block editor. Works with any theme.
  * Version:           0.2.0
  * Requires at least: 6.3
  * Requires PHP:      7.4
- * Author:            Sakar
- * Author URI:        https://sakarshrestha.com.np/
+ * Author:            WPMokshya
+ * Author URI:        https://wpmokshya.com/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       mokshya-blocks
